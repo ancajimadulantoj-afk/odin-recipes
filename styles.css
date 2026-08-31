@@ -1,0 +1,80 @@
+.title {
+    background-color: aqua;
+    padding: 10px;
+    margin: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+ul {
+    line-height: 1.8;
+    background-color: aquamarine;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+ol {
+    line-height: 1.6;
+    background-color: aquamarine;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.content {
+    text-align: center;
+}
+
+.title.content {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.text.content {
+    font-size: 20px;
+}
+
+.descripcion {
+    background-color: aquamarine;
+    padding: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+.descripcion p {
+    margin: 10px 0;
+}
+
+.pag-inicial {
+    background-color: aquamarine;
+    padding: 10px;
+}
+
+.receta-item {
+    background-color: aqua;
+    margin: 20px;
+    padding: 15px;
+    list-style: none;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+img {
+    width: 150px;
+    padding: 8px;
+    background-color: aquamarine;
+}
+
+a {
+    background-color: antiquewhite;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.receta-imagen {
+    width: 500px;
+    display: block;
+    margin: 0 auto;
+}
